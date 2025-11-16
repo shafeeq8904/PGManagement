@@ -1,0 +1,4 @@
+# Ignore ASP.NET Core appsettings files (may contain secrets)
+appsettings*.json
+/bin/
+/obj/
